@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper below.
+type: software
+title: sortedness
+version: 4.261225.0
+date-released: 2026-12-25
+license: GPL-3.0-only
+repository-code: https://github.com/sortedness/sortedness
+authors: &authors
+  - {family-names: Pereira-Santos, given-names: Davi}
+  - {family-names: Neves, given-names: Tácito T. A. T.}
+  - {family-names: de Carvalho, given-names: André C. P. L. F.}
+  - {family-names: Paulovich, given-names: Fernando V.}
+preferred-citation:
+  type: conference-paper
+  title: Nonparametric Dimensionality Reduction Quality Assessment based on Sortedness of Unrestricted Neighborhood
+  collection-title: EuroVis Workshop on Visual Analytics (EuroVA)
+  year: 2023
+  start: 31
+  end: 36
+  doi: 10.2312/eurova.20231093
+  authors: *authors
